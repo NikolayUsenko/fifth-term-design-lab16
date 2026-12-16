@@ -1,0 +1,98 @@
+{
+    "color": {
+        "gold": {
+            "300": {
+                "$value": "#E6C35A",
+                "$type": "color"
+            },
+            "400": {
+                "$value": "#D4AF37",
+                "$type": "color"
+            },
+            "500": {
+                "$value": "#B08D2E",
+                "$type": "color"
+            },
+            "600": {
+                "$value": "#9A7A22",
+                "$type": "color"
+            },
+            "700": {
+                "$value": "#7A5F18",
+                "$type": "color"
+            }
+        },
+        "black": {
+            "700": {
+                "$value": "#2E2A20",
+                "$type": "color"
+            },
+            "800": {
+                "$value": "#171717",
+                "$type": "color"
+            },
+            "900": {
+                "$value": "#0D0D0D",
+                "$type": "color"
+            }
+        },
+        "ivory": {
+            "50": {
+                "$value": "#FAF7F0",
+                "$type": "color"
+            },
+            "100": {
+                "$value": "#F1EBDC",
+                "$type": "color"
+            },
+            "300": {
+                "$value": "#E3D9C0",
+                "$type": "color"
+            }
+        },
+        "sand": {
+            "300": {
+                "$value": "#A89F8A",
+                "$type": "color"
+            },
+            "500": {
+                "$value": "#6B6455",
+                "$type": "color"
+            }
+        },
+        "cream": {
+            "100": {
+                "$value": "#F3EAD7",
+                "$type": "color"
+            }
+        },
+        "ink": {
+            "900": {
+                "$value": "#1A1A1A",
+                "$type": "color"
+            }
+        },
+        "green": {
+            "500": {
+                "$value": "#2E7D5B",
+                "$type": "color"
+            }
+        },
+        "amber": {
+            "500": {
+                "$value": "#D9822B",
+                "$type": "color"
+            }
+        },
+        "red": {
+            "500": {
+                "$value": "#C0392B",
+                "$type": "color"
+            }
+        },
+        "white": {
+            "$value": "#FFFFFF",
+            "$type": "color"
+        }
+    }
+}
