@@ -1,0 +1,33 @@
+@use '../abstracts/functions' as *;
+
+body {
+    font-family: var(--font-body);
+    font-size: rem(16);
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+}
+
+// fluid() в деле: от 28px на мобильном до 48px на десктопе
+h1 {
+    font-size: fluid(28px, 48px);
+}
+
+h2 {
+    font-size: fluid(22px, 32px);
+}
+
+h3 {
+    font-size: rem(20);
+}

@@ -1,0 +1,97 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/placeholders' as *;
+@use '../abstracts/functions' as *;
+
+// ----- Общее для чекбокса и радио -----
+.checkbox,
+.radio {
+    display: inline-flex;
+    align-items: center;
+    gap: rem(10);
+    cursor: pointer;
+    user-select: none;
+
+    &__input {
+        @include visually-hidden;
+    }
+
+    &__label {
+        font-size: rem(15);
+    }
+
+    &__box {
+        position: relative;
+        flex-shrink: 0;
+        width: rem(20);
+        height: rem(20);
+        border: 1px solid var(--color-border-strong);
+        background: var(--color-surface);
+
+        @include transition(background-color, border-color);
+    }
+}
+
+// ----- Чекбокс -----
+.checkbox {
+    &__box {
+        border-radius: rem(2);
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: rem(6);
+            top: rem(2);
+            width: rem(5);
+            height: rem(10);
+            border: solid var(--color-on-primary);
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg) scale(0);
+
+            @include transition(transform);
+        }
+    }
+
+    &__input:checked+&__box {
+        background: var(--color-primary);
+        border-color: var(--color-primary);
+
+        &::after {
+            transform: rotate(45deg) scale(1);
+        }
+    }
+
+    &__input:focus-visible+&__box {
+        @extend %focus-visible;
+    }
+}
+
+// ----- Радиокнопка -----
+.radio {
+    &__box {
+        border-radius: 50%;
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 4px;
+            background: var(--color-on-primary);
+            border-radius: 50%;
+            transform: scale(0);
+
+            @include transition(transform);
+        }
+    }
+
+    &__input:checked+&__box {
+        background: var(--color-primary);
+        border-color: var(--color-primary);
+
+        &::after {
+            transform: scale(1);
+        }
+    }
+
+    &__input:focus-visible+&__box {
+        @extend %focus-visible;
+    }
+}

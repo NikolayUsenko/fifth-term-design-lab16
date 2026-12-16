@@ -1,0 +1,51 @@
+@use '../abstracts/functions' as *;
+
+.alert {
+    display: flex;
+    gap: rem(12);
+    padding: rem(14) rem(16);
+    border-radius: rem(2);
+    border-left: 4px solid;
+    color: var(--color-text);
+
+    &__icon {
+        font-size: rem(20);
+        flex-shrink: 0;
+    }
+
+    &__content {
+        flex: 1;
+    }
+
+    &__title {
+        display: block;
+        font-family: var(--font-heading);
+        font-weight: 600;
+        margin-bottom: rem(4);
+    }
+
+    &__text {
+        font-size: rem(14);
+        color: var(--color-text-muted);
+    }
+
+    &--success {
+        background: var(--color-success-bg);
+        border-color: var(--color-success);
+    }
+
+    &--error {
+        background: var(--color-error-bg);
+        border-color: var(--color-error);
+    }
+
+    &--warning {
+        background: var(--color-warning-bg);
+        border-color: var(--color-warning);
+    }
+
+    &--info {
+        background: var(--color-primary-soft);
+        border-color: var(--color-primary);
+    }
+}

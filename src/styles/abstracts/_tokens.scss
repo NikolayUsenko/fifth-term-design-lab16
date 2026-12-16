@@ -1,0 +1,106 @@
+// ==========================================================
+// Дизайн-токены UI-кита «Люкс» (чёрно-золотая палитра, serif)
+// Уровень 1: SCSS-переменные — сырые значения
+// Уровень 2: CSS-переменные — роли (их переопределяет тема)
+// ==========================================================
+
+// ----- Золото -----
+$color-gold-300: #e6c35a;
+$color-gold-400: #d4af37;
+$color-gold-500: #b08d2e;
+$color-gold-600: #9a7a22;
+$color-gold-700: #7a5f18;
+
+// ----- Чёрный и тёплые нейтральные -----
+$color-black-900: #0d0d0d;
+$color-black-800: #171717;
+$color-black-700: #2e2a20;
+$color-ivory-50: #faf7f0;
+$color-ivory-100: #f1ebdc;
+$color-ivory-300: #e3d9c0;
+$color-sand-300: #a89f8a;
+$color-sand-500: #6b6455;
+$color-cream-100: #f3ead7;
+$color-ink-900: #1a1a1a;
+
+// ----- Статусные -----
+$color-green-500: #2e7d5b;
+$color-amber-500: #d9822b;
+$color-red-500: #c0392b;
+
+// ----- Шрифты (serif) -----
+$font-heading: 'Playfair Display', 'Times New Roman', serif;
+$font-body: 'Lora', georgia, 'Times New Roman', serif;
+
+// ========== CSS-переменные: светлая тема (по умолчанию) ==========
+:root {
+    color-scheme: light;
+
+    --font-heading: #{$font-heading};
+    --font-body: #{$font-body};
+
+    --color-primary: #{$color-gold-500};
+    --color-primary-hover: #{$color-gold-400};
+    --color-primary-active: #{$color-gold-600};
+    --color-primary-text: #{$color-gold-700};
+    --color-primary-soft: rgb(176 141 46 / 15%);
+    --color-on-primary: #{$color-black-900};
+    --color-focus: rgb(122 95 24 / 60%);
+
+    --color-text: #{$color-ink-900};
+    --color-text-muted: #{$color-sand-500};
+    --color-text-inverse: #{$color-ivory-50};
+
+    --color-bg: #{$color-ivory-50};
+    --color-bg-subtle: #{$color-ivory-100};
+    --color-surface: #fff;
+    --color-border: #{$color-ivory-300};
+    --color-border-strong: #c9bb97;
+
+    --color-success: #{$color-green-500};
+    --color-success-text: #1f5c42;
+    --color-success-bg: rgb(46 125 91 / 12%);
+    --color-warning: #{$color-amber-500};
+    --color-warning-text: #8f4f0a;
+    --color-warning-bg: rgb(217 130 43 / 14%);
+    --color-error: #{$color-red-500};
+    --color-error-text: #a5281b;
+    --color-error-bg: rgb(192 57 43 / 12%);
+
+    --shadow-sm: 0 2px 6px rgb(0 0 0 / 8%);
+    --shadow-md: 0 6px 16px rgb(0 0 0 / 12%);
+    --shadow-lg: 0 12px 32px rgb(0 0 0 / 16%);
+}
+
+// ========== Тёмная тема: чёрное + золото ==========
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-primary: #{$color-gold-400};
+    --color-primary-hover: #{$color-gold-300};
+    --color-primary-active: #{$color-gold-500};
+    --color-primary-text: #{$color-gold-400};
+    --color-primary-soft: rgb(212 175 55 / 20%);
+    --color-focus: rgb(212 175 55 / 60%);
+
+    --color-text: #{$color-cream-100};
+    --color-text-muted: #{$color-sand-300};
+    --color-text-inverse: #{$color-black-900};
+
+    --color-bg: #{$color-black-900};
+    --color-bg-subtle: #{$color-black-800};
+    --color-surface: #141414;
+    --color-border: #{$color-black-700};
+    --color-border-strong: #4a4333;
+
+    --color-success-text: #5fcf9b;
+    --color-success-bg: rgb(46 125 91 / 20%);
+    --color-warning-text: #f0a35e;
+    --color-warning-bg: rgb(217 130 43 / 20%);
+    --color-error-text: #ff8a7a;
+    --color-error-bg: rgb(192 57 43 / 22%);
+
+    --shadow-sm: 0 2px 6px rgb(0 0 0 / 40%);
+    --shadow-md: 0 6px 16px rgb(0 0 0 / 50%);
+    --shadow-lg: 0 12px 32px rgb(0 0 0 / 60%);
+}

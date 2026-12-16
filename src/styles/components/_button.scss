@@ -1,0 +1,121 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/placeholders' as *;
+@use '../abstracts/functions' as *;
+
+.btn {
+    @extend %interactive;
+    @extend %flex-center;
+
+    display: inline-flex;
+    padding: rem(12) rem(28);
+    border: 1px solid transparent;
+    border-radius: rem(2);
+    font-size: rem(13);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    gap: rem(8);
+
+    @include transition(background-color, color, border-color, transform, box-shadow);
+    @include focus-ring;
+
+    &:hover:not(:disabled) {
+        transform: translateY(-1px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+
+    // === Варианты ===
+    &--primary {
+        background: var(--color-primary);
+        border-color: var(--color-primary);
+        color: var(--color-on-primary);
+
+        &:hover:not(:disabled) {
+            background: var(--color-primary-hover);
+            border-color: var(--color-primary-hover);
+            box-shadow: var(--shadow-sm);
+        }
+
+        &:active {
+            background: var(--color-primary-active);
+        }
+    }
+
+    &--secondary {
+        background: transparent;
+        border-color: var(--color-primary);
+        color: var(--color-primary-text);
+
+        &:hover:not(:disabled) {
+            background: var(--color-primary);
+            color: var(--color-on-primary);
+        }
+    }
+
+    &--ghost {
+        background: transparent;
+        color: var(--color-text);
+
+        &:hover:not(:disabled) {
+            background: var(--color-bg-subtle);
+            color: var(--color-primary-text);
+        }
+    }
+
+    &--danger {
+        background: var(--color-error);
+        border-color: var(--color-error);
+        color: #fff;
+
+        &:hover:not(:disabled) {
+            filter: brightness(1.12);
+        }
+    }
+
+    // === Размеры ===
+    &--sm {
+        padding: rem(8) rem(16);
+        font-size: rem(11);
+    }
+
+    &--lg {
+        padding: rem(16) rem(40);
+        font-size: rem(15);
+    }
+
+    &--full {
+        width: 100%;
+    }
+
+    // === Состояния ===
+    &:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+    }
+
+    &--loading {
+        pointer-events: none;
+        opacity: 0.7;
+
+        &::after {
+            content: '';
+            width: rem(14);
+            height: rem(14);
+            border: 2px solid currentcolor;
+            border-top-color: transparent;
+            border-radius: 50%;
+            animation: spin 0.6s linear infinite;
+        }
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,48 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/functions' as *;
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+
+    &__trigger {
+        cursor: help;
+        border-bottom: 1px dashed;
+
+        @include focus-ring;
+    }
+
+    &__content {
+        position: absolute;
+        bottom: calc(100% + #{rem(8)});
+        left: 50%;
+        transform: translateX(-50%) translateY(4px);
+        min-width: rem(180);
+        padding: rem(8) rem(12);
+        background: var(--color-text);
+        color: var(--color-text-inverse);
+        border-radius: rem(2);
+        font-size: rem(13);
+        text-align: center;
+        opacity: 0;
+        pointer-events: none;
+
+        @include transition(opacity, transform);
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 6px solid transparent;
+            border-top-color: var(--color-text);
+        }
+    }
+
+    &:hover &__content,
+    &:focus-within &__content {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}

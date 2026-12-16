@@ -1,0 +1,24 @@
+{
+    "name": "fifth-term-design-lab10",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "lint": "stylelint \"src/**/*.scss\"",
+        "lint:fix": "stylelint \"src/**/*.scss\" --fix"
+    },
+    "devDependencies": {
+        "@vitejs/devtools": "^0.8.3",
+        "@vitejs/devtools-rolldown": "^0.8.3",
+        "@vitejs/devtools-vite": "^0.8.3",
+        "autoprefixer": "^10.7.1",
+        "postcss": "^8.5.34",
+        "sass": "^1.108.2",
+        "stylelint": "^18.1.0",
+        "stylelint-config-standard-scss": "^18.0.0",
+        "vite": "^8.4.0"
+    }
+}

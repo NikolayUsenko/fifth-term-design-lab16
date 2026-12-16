@@ -1,0 +1,97 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/functions' as *;
+
+.demo {
+    max-width: rem(1200);
+    margin: 0 auto;
+    padding: rem(24) rem(16);
+
+    @include respond-to('tablet') {
+        padding: rem(32) rem(24);
+    }
+
+    &__header {
+        @include flex-between;
+
+        margin-bottom: rem(32);
+        padding-bottom: rem(16);
+        border-bottom: 1px solid var(--color-primary);
+    }
+
+    &__section {
+        margin-bottom: rem(48);
+    }
+
+    &__section-title {
+        margin-bottom: rem(20);
+        padding-bottom: rem(8);
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    &__row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: rem(16);
+        align-items: center;
+        margin-bottom: rem(16);
+    }
+
+    &__stack {
+        display: flex;
+        flex-direction: column;
+        gap: rem(16);
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: rem(16);
+    }
+
+    &__swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: rem(12);
+    }
+
+    &__swatch {
+        height: rem(80);
+        border-radius: rem(4);
+        display: flex;
+        align-items: flex-end;
+        padding: rem(8);
+        font-size: rem(11);
+        color: #fff;
+        text-shadow: 0 1px 2px rgb(0 0 0 / 60%);
+        font-family: monospace;
+        border: 1px solid var(--color-border);
+    }
+
+    &__type {
+        display: flex;
+        flex-direction: column;
+        gap: rem(8);
+    }
+
+    &__shadow {
+        @include flex-center;
+
+        height: rem(80);
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: rem(4);
+        font-size: rem(13);
+
+        &--sm {
+            box-shadow: var(--shadow-sm);
+        }
+
+        &--md {
+            box-shadow: var(--shadow-md);
+        }
+
+        &--lg {
+            box-shadow: var(--shadow-lg);
+        }
+    }
+}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI-Kit «Люкс» — ЛР 10 (ФИО)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="demo">
+        <header class="demo__header">
+            <h1>UI-Kit · Люкс</h1>
+            <button class="btn btn--secondary btn--sm" id="themeToggle">🌙 Тема</button>
+        </header>
+
+        <!-- Цвета -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Цвета</h2>
+            <div class="demo__swatches">
+                <div class="demo__swatch" style="background:var(--color-primary)">primary</div>
+                <div class="demo__swatch" style="background:var(--color-primary-hover)">primary-hover</div>
+                <div class="demo__swatch" style="background:var(--color-success)">success</div>
+                <div class="demo__swatch" style="background:var(--color-warning)">warning</div>
+                <div class="demo__swatch" style="background:var(--color-error)">error</div>
+                <div class="demo__swatch" style="background:var(--color-text)">text</div>
+                <div class="demo__swatch"
+                    style="background:var(--color-bg-subtle);color:var(--color-text);text-shadow:none">bg-subtle</div>
+                <div class="demo__swatch"
+                    style="background:var(--color-border);color:var(--color-text);text-shadow:none">border</div>
+            </div>
+        </section>
+
+        <!-- Типографика -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Типографика</h2>
+            <div class="demo__type">
+                <h1>Заголовок H1 — Playfair Display</h1>
+                <h2>Заголовок H2</h2>
+                <h3>Заголовок H3</h3>
+                <p>Основной текст набран шрифтом Lora с засечками. Роскошь — это внимание к деталям.</p>
+                <p style="color:var(--color-text-muted)">Приглушённый текст (text-muted).</p>
+            </div>
+        </section>
+
+        <!-- Тени -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Тени</h2>
+            <div class="demo__grid">
+                <div class="demo__shadow demo__shadow--sm">shadow-sm</div>
+                <div class="demo__shadow demo__shadow--md">shadow-md</div>
+                <div class="demo__shadow demo__shadow--lg">shadow-lg</div>
+            </div>
+        </section>
+
+        <!-- Кнопки -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Кнопки</h2>
+            <div class="demo__row">
+                <button class="btn btn--primary">Primary</button>
+                <button class="btn btn--secondary">Secondary</button>
+                <button class="btn btn--ghost">Ghost</button>
+                <button class="btn btn--danger">Danger</button>
+            </div>
+            <div class="demo__row">
+                <button class="btn btn--primary btn--sm">Small</button>
+                <button class="btn btn--primary">Medium</button>
+                <button class="btn btn--primary btn--lg">Large</button>
+                <button class="btn btn--primary" disabled>Disabled</button>
+                <button class="btn btn--primary btn--loading">Загрузка</button>
+            </div>
+            <button class="btn btn--secondary btn--full">Full width</button>
+        </section>
+
+        <!-- Поля -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Поля ввода</h2>
+            <div class="demo__grid">
+                <div class="field">
+                    <label class="field__label" for="f1">Default</label>
+                    <input class="field__input" id="f1" placeholder="Введите текст">
+                    <span class="field__hint">Подсказка</span>
+                </div>
+                <div class="field field--error">
+                    <label class="field__label" for="f2">Error</label>
+                    <input class="field__input" id="f2" value="Неверно">
+                    <span class="field__error">Проверьте формат</span>
+                </div>
+                <div class="field field--disabled">
+                    <label class="field__label" for="f3">Disabled</label>
+                    <input class="field__input" id="f3" value="Недоступно" disabled>
+                </div>
+            </div>
+        </section>
+
+        <!-- Чекбоксы и радио -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Чекбоксы и радио</h2>
+            <div class="demo__row">
+                <label class="checkbox">
+                    <input type="checkbox" class="checkbox__input" checked>
+                    <span class="checkbox__box"></span>
+                    <span class="checkbox__label">Выбрано</span>
+                </label>
+                <label class="checkbox">
+                    <input type="checkbox" class="checkbox__input">
+                    <span class="checkbox__box"></span>
+                    <span class="checkbox__label">Не выбрано</span>
+                </label>
+                <label class="radio">
+                    <input type="radio" name="r1" class="radio__input" checked>
+                    <span class="radio__box"></span>
+                    <span class="radio__label">Радио 1</span>
+                </label>
+                <label class="radio">
+                    <input type="radio" name="r1" class="radio__input">
+                    <span class="radio__box"></span>
+                    <span class="radio__label">Радио 2</span>
+                </label>
+            </div>
+        </section>
+
+        <!-- Бейджи -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Бейджи</h2>
+            <div class="demo__row">
+                <span class="badge badge--success">Success</span>
+                <span class="badge badge--warning">Warning</span>
+                <span class="badge badge--error">Error</span>
+                <span class="badge badge--info">Info</span>
+                <span class="badge badge--info badge--lg">Info large</span>
+            </div>
+        </section>
+
+        <!-- Алерты -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Алерты</h2>
+            <div class="demo__stack">
+                <div class="alert alert--success">
+                    <span class="alert__icon">✓</span>
+                    <div class="alert__content">
+                        <strong class="alert__title">Успех</strong>
+                        <p class="alert__text">Данные сохранены.</p>
+                    </div>
+                </div>
+                <div class="alert alert--error">
+                    <span class="alert__icon">!</span>
+                    <div class="alert__content">
+                        <strong class="alert__title">Ошибка</strong>
+                        <p class="alert__text">Не удалось отправить.</p>
+                    </div>
+                </div>
+                <div class="alert alert--warning">
+                    <span class="alert__icon">⚠</span>
+                    <div class="alert__content">
+                        <strong class="alert__title">Внимание</strong>
+                        <p class="alert__text">Срок действия членства истекает.</p>
+                    </div>
+                </div>
+                <div class="alert alert--info">
+                    <span class="alert__icon">i</span>
+                    <div class="alert__content">
+                        <strong class="alert__title">Информация</strong>
+                        <p class="alert__text">Доступна новая коллекция.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Карточки -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Карточки</h2>
+            <div class="demo__grid">
+                <article class="card">
+                    <img class="card__image" src="https://picsum.photos/seed/lux1/400/300" alt="">
+                    <div class="card__body">
+                        <h3 class="card__title">Часы Aurum</h3>
+                        <p class="card__text">Механизм с автоподзаводом, корпус из жёлтого золота.</p>
+                        <div class="card__footer">
+                            <span class="card__price">249 000 ₽</span>
+                            <button class="btn btn--primary btn--sm">Купить</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card card--featured">
+                    <img class="card__image" src="https://picsum.photos/seed/lux2/400/300" alt="">
+                    <div class="card__body">
+                        <h3 class="card__title">Запонки Noir <span class="badge badge--info">Новинка</span></h3>
+                        <p class="card__text">Чёрный оникс в золотой оправе. Модификатор card--featured.</p>
+                        <div class="card__footer">
+                            <span class="card__price">38 500 ₽</span>
+                            <button class="btn btn--primary btn--sm">Купить</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card card--horizontal">
+                    <img class="card__image" src="https://picsum.photos/seed/lux3/400/400" alt="">
+                    <div class="card__body">
+                        <h3 class="card__title">Horizontal</h3>
+                        <p class="card__text">Горизонтальная карточка (card--horizontal).</p>
+                    </div>
+                </article>
+
+                <article class="card card--compact">
+                    <div class="card__body">
+                        <h3 class="card__title">Compact</h3>
+                        <p class="card__text">Компактная карточка без изображения (card--compact).</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Тултипы -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Тултипы</h2>
+            <div class="demo__row">
+                <span class="tooltip">
+                    <span class="tooltip__trigger" tabindex="0">Наведи на меня</span>
+                    <span class="tooltip__content" role="tooltip">Это подсказка</span>
+                </span>
+            </div>
+        </section>
+
+        <!-- Модалка -->
+        <section class="demo__section">
+            <h2 class="demo__section-title">Модальное окно</h2>
+            <button class="btn btn--primary" id="openModal">Открыть</button>
+        </section>
+    </div>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal__backdrop" data-close></div>
+        <div class="modal__content">
+            <button class="modal__close" data-close aria-label="Закрыть">✕</button>
+            <h2 id="modalTitle">Заголовок</h2>
+            <p>Содержимое модального окна.</p>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/placeholders' as *;
+@use '../abstracts/functions' as *;
+
+.card {
+    @extend %card-base;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    @include transition(box-shadow, transform, border-color);
+
+    &:hover {
+        box-shadow: var(--shadow-md);
+        border-color: var(--color-primary);
+        transform: translateY(-4px);
+    }
+
+    &__image {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    &__body {
+        padding: rem(20);
+        display: flex;
+        flex-direction: column;
+        gap: rem(8);
+    }
+
+    &__title {
+        font-size: rem(20);
+
+        @include truncate(2);
+    }
+
+    &__text {
+        font-size: rem(14);
+        color: var(--color-text-muted);
+
+        @include truncate(3);
+    }
+
+    &__footer {
+        @include flex-between;
+
+        margin-top: auto;
+        padding-top: rem(12);
+        border-top: 1px solid var(--color-border);
+    }
+
+    &__price {
+        font-family: var(--font-heading);
+        font-size: rem(20);
+        font-weight: 600;
+        color: var(--color-primary-text);
+    }
+
+    // === Модификаторы ===
+    &--horizontal {
+        flex-direction: row;
+    }
+
+    &--horizontal &__image {
+        width: 40%;
+        aspect-ratio: 1;
+    }
+
+    &--compact &__body {
+        padding: rem(12);
+    }
+
+    &--compact &__title {
+        font-size: rem(16);
+    }
+
+    &--featured {
+        border-color: var(--color-primary);
+        box-shadow: var(--shadow-sm);
+    }
+}
