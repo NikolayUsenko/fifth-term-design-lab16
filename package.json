@@ -4,11 +4,14 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "dev": "vite",
-        "build": "vite build",
+        "dev": "npm run tokens:validate && npm run tokens && vite",
+        "build": "npm run tokens:validate && npm run tokens && vite build",
         "preview": "vite preview",
         "lint": "stylelint \"src/**/*.scss\"",
-        "lint:fix": "stylelint \"src/**/*.scss\" --fix"
+        "lint:fix": "stylelint \"src/**/*.scss\" --fix",
+        "tokens": "node build-tokens.js",
+        "tokens:watch": "node build-tokens.js --watch",
+        "tokens:validate": "node validate-tokens.js"
     },
     "devDependencies": {
         "@vitejs/devtools": "^0.8.3",
