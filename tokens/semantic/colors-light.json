@@ -1,0 +1,100 @@
+{
+    "color": {
+        "primary": {
+            "$value": "{color.gold.500}",
+            "$type": "color"
+        },
+        "primary-hover": {
+            "$value": "{color.gold.400}",
+            "$type": "color"
+        },
+        "primary-active": {
+            "$value": "{color.gold.600}",
+            "$type": "color"
+        },
+        "primary-text": {
+            "$value": "{color.gold.700}",
+            "$type": "color"
+        },
+        "primary-soft": {
+            "$value": "#F4EEDC",
+            "$type": "color"
+        },
+        "on-primary": {
+            "$value": "{color.black.900}",
+            "$type": "color"
+        },
+        "focus": {
+            "$value": "{color.gold.600}",
+            "$type": "color"
+        },
+        "text": {
+            "$value": "{color.ink.900}",
+            "$type": "color"
+        },
+        "text-muted": {
+            "$value": "{color.sand.500}",
+            "$type": "color"
+        },
+        "text-inverse": {
+            "$value": "{color.ivory.50}",
+            "$type": "color"
+        },
+        "bg": {
+            "$value": "{color.ivory.50}",
+            "$type": "color"
+        },
+        "bg-subtle": {
+            "$value": "{color.ivory.100}",
+            "$type": "color"
+        },
+        "surface": {
+            "$value": "{color.white}",
+            "$type": "color"
+        },
+        "border": {
+            "$value": "{color.ivory.300}",
+            "$type": "color"
+        },
+        "border-strong": {
+            "$value": "#C9BB97",
+            "$type": "color"
+        },
+        "success": {
+            "$value": "{color.green.500}",
+            "$type": "color"
+        },
+        "success-text": {
+            "$value": "#1F5C42",
+            "$type": "color"
+        },
+        "success-bg": {
+            "$value": "#E8F2ED",
+            "$type": "color"
+        },
+        "warning": {
+            "$value": "{color.amber.500}",
+            "$type": "color"
+        },
+        "warning-text": {
+            "$value": "#8F4F0A",
+            "$type": "color"
+        },
+        "warning-bg": {
+            "$value": "#F8EDDF",
+            "$type": "color"
+        },
+        "error": {
+            "$value": "{color.red.500}",
+            "$type": "color"
+        },
+        "error-text": {
+            "$value": "#A5281B",
+            "$type": "color"
+        },
+        "error-bg": {
+            "$value": "#F7E8E6",
+            "$type": "color"
+        }
+    }
+}
