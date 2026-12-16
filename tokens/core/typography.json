@@ -1,14 +1,12 @@
 {
     "font": {
-        "family": {
-            "heading": {
-                "$value": "'Playfair Display', 'Times New Roman', serif",
-                "$type": "fontFamily"
-            },
-            "body": {
-                "$value": "'Lora', Georgia, 'Times New Roman', serif",
-                "$type": "fontFamily"
-            }
+        "heading": {
+            "$value": "'Playfair Display', 'Times New Roman', serif",
+            "$type": "fontFamily"
+        },
+        "body": {
+            "$value": "'Lora', Georgia, 'Times New Roman', serif",
+            "$type": "fontFamily"
         },
         "size": {
             "xs": {

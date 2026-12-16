@@ -1,5 +1,17 @@
 import StyleDictionary from 'style-dictionary';
 
+function getTokenValue(token) {
+    const value = token.$value ?? token.value;
+
+    if (value === undefined) {
+        throw new Error(
+            `У токена ${token.name} отсутствует $value`
+        );
+    }
+
+    return value;
+}
+
 // CSS-формат с возможностью задавать селектор темы.
 StyleDictionary.registerFormat({
     name: 'css/variables-themed',
@@ -15,7 +27,7 @@ StyleDictionary.registerFormat({
 `;
 
         const variables = dictionary.allTokens
-            .map(token => `  --${token.name}: ${token.value};`)
+            .map(token => `  --${token.name}: ${getTokenValue(token)};`)
             .join('\n');
 
         return `${header}${selector} {\n${variables}\n}\n`;
@@ -34,7 +46,7 @@ StyleDictionary.registerFormat({
 
             token.path.forEach((part, index) => {
                 if (index === token.path.length - 1) {
-                    current[part] = token.value;
+                    current[part] = getTokenValue(token);
                 } else {
                     current[part] ??= {};
                     current = current[part];
